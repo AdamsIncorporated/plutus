@@ -4,7 +4,7 @@
 <template>
   <main class="main">
     <Welcome text="Samuel Adams" :speed="60" style="font-size: 120px;"></Welcome>
-    <Resume/>
+    <About/>
     <Project/>
   </main>
   <Footer/>
