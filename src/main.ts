@@ -5,6 +5,7 @@ import Welcome from "./components/Welcome.vue";
 import About from "./components/About.vue";
 import Project from "./components/Project.vue";
 import Footer from "./components/Footer.vue";
+import '@fortawesome/fontawesome-free/css/all.min.css'
 
 const app = createApp(App);
 app
